@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 # This list contains the random responses (you can add your own or translate them into your own language too)
 random_responses = ["That is quite interesting, please tell me more.",
                     "I see. Do go on.",
